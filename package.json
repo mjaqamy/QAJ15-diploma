@@ -1,0 +1,20 @@
+{
+  "name": "qaj15-diploma-task1-registration-form",
+  "version": "1.0.0",
+  "description": "Tests for registration form",
+  "homepage": "https://github.com/mjaqamy/QAJ15-diploma-task1-registration-form#readme",
+  "bugs": {
+    "url": "https://github.com/mjaqamy/QAJ15-diploma-task1-registration-form/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mjaqamy/QAJ15-diploma-task1-registration-form.git"
+  },
+  "license": "ISC",
+  "author": "Yuliya Manko",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
