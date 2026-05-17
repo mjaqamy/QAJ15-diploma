@@ -22,7 +22,7 @@ export class RegistrationForm {
         return hasExpectedLength && hasAtLeastOneLetter;
     }
     validateEmail(email: string): boolean {
-        const emailLengthMin = 6;
+        const emailLengthMin = 10;
         const emailLengthMax = 50;
         const cleanEmail = email.trim();
         const hasExpectedLength = cleanEmail.length >= emailLengthMin && cleanEmail.length <= emailLengthMax;
