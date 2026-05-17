@@ -31,7 +31,3 @@ export class RegistrationForm {
     }
 }
 export const reg = new RegistrationForm();
-
-// console.log(reg.validateFirstName("你好 123_456"));
-// console.log(reg.validateLastName(" A 123"));
-//console.log(reg.validateEmail("hhh.d@ru"));
