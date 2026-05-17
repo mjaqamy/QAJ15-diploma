@@ -12,12 +12,13 @@
     },
     "license": "ISC",
     "author": "Yuliya Manko",
-    "type": "commonjs",
+    "type": "module",
     "main": "index.js",
     "scripts": {
         "format": "prettier --write .",
         "lint": "eslint .",
-        "lint:fix": "eslint . --fix"
+        "lint:fix": "eslint . --fix",
+        "jest": "npx jest --config ./jest/config_jest/jest.config.js"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
