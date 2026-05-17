@@ -9,7 +9,7 @@
         "forceConsistentCasingInFileNames": true,
         "lib": ["ESNext", "dom"],
         "rootDir": "./",
-        "types": ["jest", "node"] 
+        "types": ["jest", "node"]
     },
     "ts-node": {
         "esm": true,
